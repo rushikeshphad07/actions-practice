@@ -19,7 +19,7 @@ jobs:
                 java-version: '25'
 
             - name: Build and Test (Maven)
-              working-directory: /springboot/hello-spring
+              working-directory: springboot/hello-spring
               run: mvn -B clean verify
 
             - name: Upload Test Reports
