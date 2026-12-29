@@ -1,7 +1,10 @@
 name: Hello Spring Boot App To Dockers
 
 on:
-    push
+    workflow_dispatch: 
+    push:
+      paths: 
+        - "springboot/hello-spring"
 
 jobs:
     build-test:
