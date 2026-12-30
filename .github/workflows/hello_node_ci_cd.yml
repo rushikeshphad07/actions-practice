@@ -1,4 +1,4 @@
-name: Hello Node App To AWS eks
+name: Hello Node App To AWS EKS
 
 on:
     workflow_dispatch: 
