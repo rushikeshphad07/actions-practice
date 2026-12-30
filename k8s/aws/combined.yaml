@@ -20,7 +20,8 @@ spec:
     spec:                       
       containers:
         - name: app-hello          
-          image: rushikeshphad07/hello-spring
+          # image: rushikeshphad07/hello-spring
+          image: rushikeshphad07/hello-node
           env:
             - name: ENV_VALUE
               value: "Hello From CI-CD Pipeline"         
