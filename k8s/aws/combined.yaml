@@ -26,17 +26,6 @@ spec:
               value: "Hello From Combined.yaml"         
             - name: DB_PASSWORD
               value: "cGFzc3dvcmQ="
-          # env:
-          #   - name: APP_MESSAGEE
-          #     valueFrom: 
-          #       configMapKeyRef:
-          #         name: app-config
-          #         key: APP_MESSAGE
-          #   - name: DB_PASSWORDD
-          #     valueFrom:
-          #       secretKeyRef:
-          #         name: db-secret
-          #         key: DB_PASSWORD
           ports:
             - containerPort: 80 
 
