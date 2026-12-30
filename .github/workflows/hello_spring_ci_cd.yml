@@ -1,4 +1,4 @@
-name: Hello Spring Boot App To Docker
+name: Hello Spring Boot App To AWS EKS
 
 on:
     workflow_dispatch: 
