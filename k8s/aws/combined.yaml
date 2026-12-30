@@ -21,12 +21,13 @@ spec:
       containers:
         - name: app-hello          
           # image: rushikeshphad07/hello-spring
-          image: rushikeshphad07/hello-node
+          # image: rushikeshphad07/hello-node
+          image: rushikeshphad07/hello-python
           env:
             - name: ENV_VALUE
               value: "Hello From CI-CD Pipeline"         
           ports:
-            - containerPort: 3000
+            - containerPort: 5000
 
 
 ---
@@ -47,4 +48,4 @@ spec:
   
   ports:
     - port: 80   
-      targetPort: 3000
+      targetPort: 5000
